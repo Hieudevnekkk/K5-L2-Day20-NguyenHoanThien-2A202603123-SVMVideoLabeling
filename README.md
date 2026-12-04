@@ -6,7 +6,7 @@ Học viên: Nguyễn Hoàn Thiện (2A202603123)
 
 | File | Nội dung |
 |---|---|
-| `sources.csv`, `contact_sheet.jpg`, `frames/` | 10 clip × 20 frame, rộng 1280 px |
+| `sources.csv`, `contact_sheet.jpg` | Thông tin 10 clip × 20 frame (1280 px); ảnh ghép đã làm mờ biển số/mặt người (`frames/` giữ trên Drive/máy nhóm theo `QCD-26`) |
 | `guideline_v0.pdf`, `guideline_v1.pdf`, `changelog.md` | Guideline và nhật ký thay đổi |
 | `cvat_export/` | CVAT for video 1.1; overlap clip có file từng người và team-gold |
 | `iaa_report.md` | Đồng thuận v0 và v1 |

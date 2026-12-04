@@ -53,10 +53,7 @@
     <box frame="7" keyframe="1" outside="0" occluded="0" xtl="443.10" ytl="0.00" xbr="670.00" ybr="43.50" z_order="0">
       <attribute name="color">xanh</attribute>
     </box>
-    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="443.10" ytl="0.00" xbr="670.00" ybr="33.20" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box frame="9" keyframe="1" outside="1" occluded="0" xtl="443.10" ytl="0.00" xbr="670.00" ybr="33.20" z_order="0">
+    <box frame="8" keyframe="1" outside="1" occluded="0" xtl="443.10" ytl="0.00" xbr="670.00" ybr="43.50" z_order="0">
       <attribute name="color">xanh</attribute>
     </box>
   </track>
@@ -140,10 +137,7 @@
     <box frame="3" keyframe="0" outside="0" occluded="0" xtl="830.08" ytl="0.00" xbr="894.70" ybr="43.77" z_order="0">
       <attribute name="sign_group">chỉ dẫn</attribute>
     </box>
-    <box frame="4" keyframe="1" outside="0" occluded="0" xtl="831.40" ytl="0.00" xbr="897.70" ybr="39.80" z_order="0">
-      <attribute name="sign_group">chỉ dẫn</attribute>
-    </box>
-    <box frame="5" keyframe="1" outside="1" occluded="0" xtl="831.40" ytl="0.00" xbr="897.70" ybr="39.80" z_order="0">
+    <box frame="4" keyframe="0" outside="1" occluded="0" xtl="830.08" ytl="0.00" xbr="894.70" ybr="43.77" z_order="0">
       <attribute name="sign_group">chỉ dẫn</attribute>
     </box>
   </track>
@@ -200,17 +194,11 @@
     </box>
   </track>
   <track id="7" label="traffic_sign" source="manual">
-    <box frame="18" keyframe="1" outside="0" occluded="0" xtl="323.50" ytl="161.80" xbr="364.60" ybr="201.50" z_order="0">
-      <attribute name="sign_group">cấm</attribute>
-    </box>
     <box frame="19" keyframe="1" outside="0" occluded="0" xtl="318.20" ytl="152.50" xbr="360.70" ybr="196.20" z_order="0">
       <attribute name="sign_group">cấm</attribute>
     </box>
   </track>
   <track id="8" label="traffic_sign" source="manual">
-    <box frame="18" keyframe="1" outside="0" occluded="0" xtl="324.90" ytl="249.30" xbr="367.30" ybr="289.10" z_order="0">
-      <attribute name="sign_group">cấm</attribute>
-    </box>
     <box frame="19" keyframe="1" outside="0" occluded="0" xtl="318.20" ytl="242.70" xbr="360.70" ybr="285.10" z_order="0">
       <attribute name="sign_group">cấm</attribute>
     </box>

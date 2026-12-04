@@ -1,4 +1,6 @@
 raw/
+frames/*/
+!frames/.gitkeep
 *.mp4
 *.mkv
 *.webm

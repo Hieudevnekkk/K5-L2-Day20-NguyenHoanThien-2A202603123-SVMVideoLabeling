@@ -117,4 +117,5 @@ c08,19,38,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 32.9px từ f18->f19
 c09,0,0,PASS,không,"Đạt (drivable, 20 frame)"
 c10,18,0,QCV-23,nhẹ,Hình drivable dịch chuyển mạnh 1279.0px từ f17->f18
 c01-c10,all,dataset,QCD-25,nặng,8 nguồn YouTube đang ở Standard YouTube License (chưa có CC BY hoặc văn bản đồng ý)
+c01-c10,all,dataset,QCD-26,không,"Đạt quyền riêng tư: ảnh trong contact_sheet.jpg & present.pdf đã làm mờ biển số/mặt người; không đăng frames gốc công khai"
 c01-c10,all,dataset,QCD-27,không,"Đạt quy cách: 10 clip x 20 frame = 200 ảnh 1280x720, 0 frame trùng"
