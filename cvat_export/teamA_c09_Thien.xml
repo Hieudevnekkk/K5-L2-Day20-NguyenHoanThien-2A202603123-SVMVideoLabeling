@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>56</id>
+      <size>20</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-04 04:40:35.920376+00:00</created>
+      <updated>2026-12-04 12:28:51.383423+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>56</id>
+          <start>0</start>
+          <stop>19</stop>
+          <url>http://localhost:8080/api/jobs/56/dataset/export/api/jobs/56</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>leejihoon</username>
+        <email>leejihoon@local.test</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>drivable</name>
+          <color>#47b772</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>lane</name>
+          <color>#b8e2ef</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>line_type</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>liền</default_value>
+              <values>liền
+đứt
+đôi</values>
+            </attribute>
+            <attribute>
+              <name>line_color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>trắng</default_value>
+              <values>trắng
+vàng</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#d0a000</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>không rõ</default_value>
+              <values>đỏ
+vàng
+xanh
+không rõ</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#502080</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>sign_group</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>không rõ</default_value>
+              <values>cấm
+nguy hiểm
+hiệu lệnh
+chỉ dẫn
+phụ
+không rõ</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>crosswalk</name>
+          <color>#802040</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-12-04 12:29:01.888353+00:00</dumped>
+  </meta>
+  <track id="0" label="drivable" source="manual">
+    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;871.40,719.27;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="1" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;870.66,719.32;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="2" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;869.91,719.37;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="3" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;869.16,719.41;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="4" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;868.42,719.46;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="5" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;867.67,719.51;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="6" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;866.92,719.56;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="7" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;866.17,719.61;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="8" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;865.43,719.66;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="9" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;864.68,719.71;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="10" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;863.93,719.76;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="11" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;863.19,719.80;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="12" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;862.44,719.85;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="13" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;861.69,719.90;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="14" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;860.95,719.95;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="15" keyframe="1" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;860.20,720.00;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="16" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;860.20,720.00;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="17" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;860.20,720.00;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="18" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;860.20,720.00;696.97,720.00" z_order="0">
+    </polygon>
+    <polygon frame="19" keyframe="0" outside="0" occluded="0" points="303.22,720.00;436.50,552.80;536.07,519.34;588.64,524.92;608.55,548.02;647.58,520.14;703.34,517.75;710.51,588.64;779.80,607.76;860.20,720.00;696.97,720.00" z_order="0">
+    </polygon>
+  </track>
+</annotations>
