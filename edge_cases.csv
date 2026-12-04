@@ -1,1 +1,7 @@
 case_id,clip_id,frame,description,label_ann1,label_ann2,type_ABCD,cr_id
+EC-01,c02,f00-f19,Biển báo và đèn giao thông xa nhỏ hơn 40 px: Dung và Duc bỏ theo ngưỡng 40 px; Thien/Chung/Hieu gán cả box 19-39 px làm F1 giảm còn 0.341,Khong gan (<40px),Gan ca box 19-39px,B,CR-teamA-01
+EC-02,c02,f00-f09,Đèn đếm ngược cạnh cụm 3 đèn tín hiệu trên giàn: Duc gộp 1 box chung; Dung chỉ vẽ bộ đếm; Thien/Hieu tách 2 box riêng,Gop 1 box chung,Tach rieng 2 box,B,CR-teamA-02
+EC-03,c02,f00-f08,Biển chỉ dẫn hướng đường xanh chữ nhật (Đường Hậu Giang) trên giàn: Duc/Chung gán 'chỉ dẫn'; Dung/Thien gán 'hiệu lệnh'; Hieu để 'không rõ' (kappa=0.509),sign_group=chỉ dẫn,sign_group=hiệu lệnh,B,CR-teamA-02
+EC-04,c02,f00-f19,Vạch phân làn trong lòng giao lộ có crosswalk: Chung tách 3 đoạn lane; Dung vẽ 1 đường dài; Duc/Hieu/Thien không vẽ (F1 lane=0.000),Ve lane qua giao lo,Khong ve lane,B,CR-teamA-03
+EC-05,c09,f14-f19,Hẻm nhỏ bị xe máy và người đi bộ che một phần cuối clip: Hieu tách thêm track drivable mới (ID switch=1); Thien khoét sâu polygon né xe máy; Chung/Duc/Dung giữ 1 track liền,Giu 1 track drivable,Tach track / khoet sau,C,CR-teamA-04
+EC-06,c03,f00-f19,Dòng chữ quảng cáo xanh lớn và tọa độ GPS/tốc độ đè lên phần mặt đường sát đáy khung hình,Bo vung chu day anh,Vung khong gan (loai D),D,CR-teamA-04

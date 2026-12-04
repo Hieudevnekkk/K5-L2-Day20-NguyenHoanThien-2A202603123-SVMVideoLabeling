@@ -1,1 +1,120 @@
 clip_id,frame,track_id,qc_code,severity,note
+c01,1,0,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 31.3px từ f0->f1
+c01,1,1,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 116.7px từ f0->f1
+c01,1,2,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 91.1px từ f0->f1
+c01,0,3,PASS,không,"Đạt (lane, 20 frame)"
+c01,1,4,QCV-23,nhẹ,Hình drivable dịch chuyển mạnh 31.3px từ f0->f1
+c01,5,5,PASS,không,"Đạt (traffic_sign, 15 frame)"
+c02,4,0,QCV-23,nhẹ,Hình drivable dịch chuyển mạnh 71.0px từ f3->f4
+c02,8,1,PASS,không,"Đạt (traffic_light, 2 frame)"
+c02,1,2,PASS,không,"Đạt (traffic_sign, 2 frame)"
+c02,0,3,PASS,không,"Đạt (crosswalk, 20 frame)"
+c02,0,4,QC2-14,chính,Box traffic_sign cao tối đa 31.6px < ngưỡng 40px
+c02,0,5,QC2-14,chính,Box traffic_sign cao tối đa 36.4px < ngưỡng 40px
+c02,0,6,QC2-14,chính,Box traffic_sign cao tối đa 33.3px < ngưỡng 40px
+c02,0,7,QC2-14,chính,Box traffic_sign cao tối đa 39.1px < ngưỡng 40px
+c02,0,8,QC2-14,chính,Box traffic_sign cao tối đa 29.2px < ngưỡng 40px
+c02,0,9,QC2-14,chính,Box traffic_sign cao tối đa 33.3px < ngưỡng 40px
+c02,0,10,QC2-14,chính,Box traffic_sign cao tối đa 27.2px < ngưỡng 40px
+c02,0,11,QC2-14,chính,Box traffic_sign cao tối đa 26.7px < ngưỡng 40px
+c02,0,12,QC2-14,chính,Box traffic_sign cao tối đa 25.6px < ngưỡng 40px
+c02,0,13,QC2-14,chính,Box traffic_sign cao tối đa 30.9px < ngưỡng 40px
+c02,0,14,QC2-14,chính,Box traffic_sign cao tối đa 19.8px < ngưỡng 40px
+c02,0,15,QC2-14,chính,Box traffic_sign cao tối đa 20.2px < ngưỡng 40px
+c02,0,16,PASS,không,"Đạt (traffic_light, 8 frame)"
+c02,0,17,PASS,không,"Đạt (traffic_light, 8 frame)"
+c02,0,18,PASS,không,"Đạt (traffic_light, 9 frame)"
+c02,0,19,QC2-14,chính,Box traffic_light cao tối đa 38.5px < ngưỡng 40px
+c02,0,20,PASS,không,"Đạt (traffic_light, 10 frame)"
+c02,0,21,QC2-14,chính,Box traffic_light cao tối đa 32.6px < ngưỡng 40px
+c02,0,22,PASS,không,"Đạt (traffic_light, 10 frame)"
+c02,0,23,QC2-14,chính,Box traffic_light cao tối đa 27.1px < ngưỡng 40px
+c02,0,24,QC2-14,chính,Box traffic_light cao tối đa 30.8px < ngưỡng 40px
+c02,0,24,QC1-06,chính,Để 'không rõ' màu đèn dù ảnh ban ngày nhìn rõ
+c02,0,25,PASS,không,"Đạt (traffic_sign, 8 frame)"
+c02,0,26,PASS,không,"Đạt (traffic_sign, 8 frame)"
+c02,0,27,PASS,không,"Đạt (traffic_sign, 8 frame)"
+c03,0,0,PASS,không,"Đạt (traffic_light, 18 frame)"
+c03,0,1,PASS,không,"Đạt (traffic_light, 15 frame)"
+c03,0,2,PASS,không,"Đạt (traffic_light, 13 frame)"
+c03,8,3,PASS,không,"Đạt (traffic_light, 7 frame)"
+c03,0,4,PASS,không,"Đạt (crosswalk, 20 frame)"
+c03,0,5,PASS,không,"Đạt (lane, 20 frame)"
+c03,6,6,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 44.5px từ f5->f6
+c03,16,7,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 54.6px từ f15->f16
+c03,0,8,PASS,không,"Đạt (drivable, 20 frame)"
+c04,10,0,PASS,không,"Đạt (traffic_sign, 10 frame)"
+c04,11,1,PASS,không,"Đạt (traffic_sign, 9 frame)"
+c04,0,2,PASS,không,"Đạt (lane, 20 frame)"
+c04,0,3,PASS,không,"Đạt (lane, 20 frame)"
+c04,11,4,QCV-23,nhẹ,Hình crosswalk dịch chuyển mạnh 67.5px từ f10->f11
+c04,9,5,PASS,không,"Đạt (road_arrow, 11 frame)"
+c04,15,6,QCV-23,nhẹ,Hình road_arrow dịch chuyển mạnh 37.9px từ f14->f15
+c04,0,7,PASS,không,"Đạt (drivable, 20 frame)"
+c04,0,8,PASS,không,"Đạt (road_curb, 20 frame)"
+c04,1,9,QCV-23,nhẹ,Hình road_curb dịch chuyển mạnh 37.6px từ f0->f1
+c05,0,0,PASS,không,"Đạt (traffic_light, 12 frame)"
+c05,0,1,PASS,không,"Đạt (traffic_sign, 5 frame)"
+c05,6,2,QCV-22,chính,Flicker thuộc tính traffic_light f5->f6: {'color': 'xanh'} -> {'color': 'không rõ'}
+c05,6,3,QCV-22,chính,Flicker thuộc tính traffic_light f5->f6: {'color': 'đỏ'} -> {'color': 'không rõ'}
+c05,15,4,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 32.7px từ f14->f15
+c05,15,5,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 33.7px từ f14->f15
+c05,4,6,QCV-23,nhẹ,Hình road_arrow dịch chuyển mạnh 30.6px từ f3->f4
+c05,10,7,QCV-23,nhẹ,Hình road_curb dịch chuyển mạnh 44.8px từ f9->f10
+c05,9,8,QCV-23,nhẹ,Hình road_curb dịch chuyển mạnh 38.1px từ f8->f9
+c05,14,9,QCV-23,nhẹ,Hình crosswalk dịch chuyển mạnh 590.4px từ f13->f14
+c05,18,10,QCV-23,nhẹ,Hình drivable dịch chuyển mạnh 389.6px từ f17->f18
+c06,0,0,PASS,không,"Đạt (drivable, 20 frame)"
+c06,0,1,PASS,không,"Đạt (lane, 20 frame)"
+c06,0,2,PASS,không,"Đạt (lane, 20 frame)"
+c06,0,3,PASS,không,"Đạt (lane, 20 frame)"
+c06,0,4,PASS,không,"Đạt (lane, 20 frame)"
+c07,9,0,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 30.6px từ f8->f9
+c07,0,1,PASS,không,"Đạt (lane, 20 frame)"
+c07,9,2,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 119.4px từ f8->f9
+c07,4,3,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 631.1px từ f3->f4
+c07,0,4,PASS,không,"Đạt (road_curb, 20 frame)"
+c07,0,5,PASS,không,"Đạt (drivable, 20 frame)"
+c08,14,0,QCV-23,nhẹ,Hình drivable dịch chuyển mạnh 545.2px từ f13->f14
+c08,3,1,QCV-23,nhẹ,Hình drivable dịch chuyển mạnh 64.4px từ f2->f3
+c08,11,2,QCV-23,nhẹ,Hình crosswalk dịch chuyển mạnh 83.1px từ f10->f11
+c08,1,3,QCV-23,nhẹ,Hình road_curb dịch chuyển mạnh 38.2px từ f0->f1
+c08,15,4,QCV-23,nhẹ,Hình road_curb dịch chuyển mạnh 45.5px từ f14->f15
+c08,18,5,QCV-23,nhẹ,Hình road_curb dịch chuyển mạnh 48.2px từ f17->f18
+c08,0,6,PASS,không,"Đạt (road_curb, 20 frame)"
+c08,0,7,PASS,không,"Đạt (road_arrow, 15 frame)"
+c08,0,8,PASS,không,"Đạt (traffic_sign, 9 frame)"
+c08,0,9,PASS,không,"Đạt (traffic_sign, 8 frame)"
+c08,0,10,QC2-14,chính,Box traffic_sign cao tối đa 16.8px < ngưỡng 40px
+c08,0,11,QC2-14,chính,Box traffic_sign cao tối đa 19.0px < ngưỡng 40px
+c08,0,12,QC2-14,chính,Box traffic_sign cao tối đa 14.9px < ngưỡng 40px
+c08,0,13,QC2-14,chính,Box traffic_sign cao tối đa 15.0px < ngưỡng 40px
+c08,0,14,QC2-14,chính,Box traffic_sign cao tối đa 23.0px < ngưỡng 40px
+c08,0,15,QC2-14,chính,Box traffic_sign cao tối đa 21.0px < ngưỡng 40px
+c08,0,16,QC2-14,chính,Box traffic_sign cao tối đa 16.6px < ngưỡng 40px
+c08,0,17,QC2-14,chính,Box traffic_sign cao tối đa 17.9px < ngưỡng 40px
+c08,0,18,QC2-14,chính,Box traffic_sign cao tối đa 14.1px < ngưỡng 40px
+c08,0,19,QC2-14,chính,Box traffic_sign cao tối đa 18.1px < ngưỡng 40px
+c08,0,20,PASS,không,"Đạt (traffic_light, 7 frame)"
+c08,0,21,PASS,không,"Đạt (traffic_light, 5 frame)"
+c08,0,22,PASS,không,"Đạt (traffic_light, 5 frame)"
+c08,0,23,QC2-14,chính,Box traffic_light cao tối đa 34.0px < ngưỡng 40px
+c08,0,24,QC2-14,chính,Box traffic_light cao tối đa 39.2px < ngưỡng 40px
+c08,0,25,PASS,không,"Đạt (traffic_light, 7 frame)"
+c08,0,26,QC2-14,chính,Box traffic_light cao tối đa 17.9px < ngưỡng 40px
+c08,0,27,QC2-14,chính,Box traffic_light cao tối đa 17.9px < ngưỡng 40px
+c08,0,28,QC2-14,chính,Box traffic_light cao tối đa 20.7px < ngưỡng 40px
+c08,0,29,QC2-14,chính,Box traffic_light cao tối đa 19.4px < ngưỡng 40px
+c08,0,30,QC2-14,chính,Box traffic_light cao tối đa 19.5px < ngưỡng 40px
+c08,0,31,QC2-14,chính,Box traffic_light cao tối đa 19.5px < ngưỡng 40px
+c08,0,32,QC2-14,chính,Box traffic_light cao tối đa 20.8px < ngưỡng 40px
+c08,0,33,PASS,không,"Đạt (lane, 12 frame)"
+c08,9,34,PASS,không,"Đạt (lane, 8 frame)"
+c08,11,35,PASS,không,"Đạt (lane, 8 frame)"
+c08,14,36,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 39.5px từ f13->f14
+c08,18,37,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 42.9px từ f17->f18
+c08,19,38,QCV-23,nhẹ,Hình lane dịch chuyển mạnh 32.9px từ f18->f19
+c09,0,0,PASS,không,"Đạt (drivable, 20 frame)"
+c10,18,0,QCV-23,nhẹ,Hình drivable dịch chuyển mạnh 1279.0px từ f17->f18
+c01-c10,all,dataset,QCD-25,nặng,8 nguồn YouTube đang ở Standard YouTube License (chưa có CC BY hoặc văn bản đồng ý)
+c01-c10,all,dataset,QCD-27,không,"Đạt quy cách: 10 clip x 20 frame = 200 ảnh 1280x720, 0 frame trùng"
