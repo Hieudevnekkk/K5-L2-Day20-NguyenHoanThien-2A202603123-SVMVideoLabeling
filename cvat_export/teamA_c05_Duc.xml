@@ -2,14 +2,15 @@
 <annotations>
   <version>1.1</version>
   <meta>
-    <job>
+    <task>
       <id>40</id>
+      <name>Lab day20 - c05</name>
       <size>20</size>
       <mode>annotation</mode>
       <overlap>0</overlap>
       <bugtracker></bugtracker>
       <created>2026-12-04 09:41:10.041756+00:00</created>
-      <updated>2026-12-04 10:19:04.280010+00:00</updated>
+      <updated>2026-12-04 10:19:04.288818+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>19</stop_frame>
@@ -19,7 +20,7 @@
           <id>40</id>
           <start>0</start>
           <stop>19</stop>
-          <url>http://localhost:8080/api/jobs/40/dataset/export/api/jobs/40</url>
+          <url>http://localhost:8080/api/tasks/40/dataset/export/api/jobs/40</url>
         </segment>
       </segments>
       <owner>
@@ -142,445 +143,454 @@ khác</values>
           </attributes>
         </label>
       </labels>
-    </job>
-    <dumped>2026-12-04 10:19:19.608215+00:00</dumped>
+    </task>
+    <dumped>2026-12-04 10:26:47.393995+00:00</dumped>
   </meta>
-  <image id="0" name="teamA_c05_001.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="1040.90" ytl="373.10" xbr="1070.10" ybr="437.60" z_order="0">
+  <track id="0" label="traffic_light" source="manual">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="1040.90" ytl="373.10" xbr="1070.10" ybr="437.60" z_order="0">
       <attribute name="color">xanh</attribute>
     </box>
-    <box label="traffic_sign" source="manual" occluded="0" xtl="1182.80" ytl="384.50" xbr="1246.40" ybr="446.90" z_order="0">
+    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="1048.45" ytl="371.94" xbr="1077.25" ybr="435.60" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="1056.00" ytl="370.78" xbr="1084.40" ybr="433.60" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="3" keyframe="0" outside="0" occluded="0" xtl="1066.85" ytl="368.22" xbr="1094.12" ybr="433.10" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="4" keyframe="1" outside="0" occluded="0" xtl="1077.70" ytl="365.65" xbr="1103.84" ybr="432.60" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="5" keyframe="0" outside="0" occluded="0" xtl="1090.83" ytl="361.39" xbr="1120.04" ybr="430.39" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="1103.96" ytl="357.12" xbr="1136.24" ybr="428.19" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="1124.51" ytl="351.63" xbr="1159.85" ybr="424.74" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="1145.05" ytl="346.13" xbr="1183.47" ybr="421.30" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="9" keyframe="0" outside="0" occluded="0" xtl="1172.47" ytl="334.56" xbr="1211.08" ybr="414.75" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="1199.90" ytl="323.00" xbr="1238.70" ybr="408.20" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="1233.10" ytl="310.20" xbr="1279.60" ybr="399.10" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="1" occluded="0" xtl="1233.10" ytl="263.90" xbr="1279.60" ybr="399.10" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+  </track>
+  <track id="1" label="traffic_sign" source="manual">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="1182.80" ytl="384.50" xbr="1246.40" ybr="446.90" z_order="0">
       <attribute name="sign_group">chỉ dẫn</attribute>
     </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="475.18" ytl="231.57" xbr="543.09" ybr="252.61" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="321.43" ytl="230.35" xbr="389.36" ybr="255.67" z_order="0">
-      <attribute name="color">đỏ</attribute>
-    </box>
-    <polyline label="lane" source="manual" occluded="0" points="379.18,718.30;491.04,627.78" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="933.56,720.00;786.19,622.85" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polygon label="road_arrow" source="manual" occluded="0" points="329.32,637.20;365.29,621.06;336.70,616.91;339.46,614.60;316.86,615.98;315.48,622.90;325.63,620.13;343.15,623.36;320.09,636.28" z_order="0">
-      <attribute name="arrow_type">trái</attribute>
-    </polygon>
-    <polyline label="road_curb" source="manual" occluded="0" points="1275.35,675.66;987.12,599.95" z_order="0">
-    </polyline>
-    <polyline label="road_curb" source="manual" occluded="0" points="47.52,667.17;288.36,602.48" z_order="0">
-    </polyline>
-  </image>
-  <image id="1" name="teamA_c05_002.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="1048.45" ytl="371.94" xbr="1077.25" ybr="435.60" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_sign" source="manual" occluded="0" xtl="1197.35" ytl="382.55" xbr="1262.30" ybr="445.55" z_order="0">
+    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="1197.35" ytl="382.55" xbr="1262.30" ybr="445.55" z_order="0">
       <attribute name="sign_group">chỉ dẫn</attribute>
     </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="474.70" ytl="227.74" xbr="541.65" ybr="250.71" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="316.19" ytl="226.65" xbr="384.11" ybr="251.97" z_order="0">
-      <attribute name="color">đỏ</attribute>
-    </box>
-    <polyline label="lane" source="manual" occluded="0" points="379.18,718.30;497.72,622.99" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="933.56,720.00;777.34,616.77" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polygon label="road_arrow" source="manual" occluded="0" points="319.16,641.70;358.75,624.48;328.95,620.70;330.33,619.55;333.43,617.85;309.28,620.14;308.59,623.60;309.99,626.15;320.11,623.92;336.78,626.63;310.80,640.59" z_order="0">
-      <attribute name="arrow_type">trái</attribute>
-    </polygon>
-    <polyline label="road_curb" source="manual" occluded="0" points="1275.35,675.66;995.71,601.22" z_order="0">
-    </polyline>
-    <polyline label="road_curb" source="manual" occluded="1" points="26.06,673.24;288.36,602.48" z_order="0">
-    </polyline>
-  </image>
-  <image id="2" name="teamA_c05_003.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="1056.00" ytl="370.78" xbr="1084.40" ybr="433.60" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_sign" source="manual" occluded="0" xtl="1211.90" ytl="380.60" xbr="1278.20" ybr="444.20" z_order="0">
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="1211.90" ytl="380.60" xbr="1278.20" ybr="444.20" z_order="0">
       <attribute name="sign_group">chỉ dẫn</attribute>
     </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="474.23" ytl="223.90" xbr="540.22" ybr="248.80" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="310.94" ytl="222.95" xbr="378.86" ybr="248.26" z_order="0">
-      <attribute name="color">đỏ</attribute>
-    </box>
-    <polyline label="lane" source="manual" occluded="0" points="379.18,718.30;504.40,618.20" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="933.56,720.00;768.50,610.70" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polygon label="road_arrow" source="manual" occluded="0" points="309.00,646.20;352.20,627.90;321.20,624.50;327.40,621.10;301.70,624.30;304.50,629.40;314.60,627.70;330.40,629.90;301.50,644.90" z_order="0">
-      <attribute name="arrow_type">trái</attribute>
-    </polygon>
-    <polyline label="road_curb" source="manual" occluded="0" points="1275.35,675.66;1004.30,602.50" z_order="0">
-    </polyline>
-    <polyline label="road_curb" source="manual" occluded="1" points="4.60,679.30;273.60,603.10" z_order="0">
-    </polyline>
-  </image>
-  <image id="3" name="teamA_c05_004.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="1066.85" ytl="368.22" xbr="1094.12" ybr="433.10" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_sign" source="manual" occluded="0" xtl="1230.50" ytl="375.20" xbr="1279.60" ybr="444.20" z_order="0">
+    <box frame="3" keyframe="1" outside="0" occluded="0" xtl="1230.50" ytl="375.20" xbr="1279.60" ybr="444.20" z_order="0">
       <attribute name="sign_group">chỉ dẫn</attribute>
     </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="469.45" ytl="218.16" xbr="535.43" ybr="243.06" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="304.14" ytl="216.46" xbr="372.07" ybr="241.78" z_order="0">
-      <attribute name="color">đỏ</attribute>
-    </box>
-    <polyline label="lane" source="manual" occluded="0" points="379.18,718.30;509.05,614.65" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="933.56,720.00;766.70,608.20" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polygon label="road_arrow" source="manual" occluded="1" points="309.00,646.20;352.20,627.90;321.20,624.50;327.40,621.10;301.70,624.30;304.50,629.40;314.60,627.70;330.40,629.90;301.50,644.90" z_order="0">
-      <attribute name="arrow_type">trái</attribute>
-    </polygon>
-    <polyline label="road_curb" source="manual" occluded="0" points="1275.35,675.66;1014.15,605.95" z_order="0">
-    </polyline>
-    <polyline label="road_curb" source="manual" occluded="1" points="4.60,679.30;257.60,612.70" z_order="0">
-    </polyline>
-    <polygon label="drivable" source="manual" occluded="0" points="393.72,718.03;431.43,690.61;875.39,683.75;923.38,716.32" z_order="0">
-    </polygon>
-  </image>
-  <image id="4" name="teamA_c05_005.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="1077.70" ytl="365.65" xbr="1103.84" ybr="432.60" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_sign" source="manual" occluded="0" xtl="1257.10" ytl="366.30" xbr="1279.60" ybr="446.40" z_order="0">
+    <box frame="4" keyframe="1" outside="0" occluded="0" xtl="1257.10" ytl="366.30" xbr="1279.60" ybr="446.40" z_order="0">
       <attribute name="sign_group">chỉ dẫn</attribute>
     </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="464.67" ytl="212.42" xbr="530.65" ybr="237.32" z_order="0">
+    <box frame="5" keyframe="1" outside="1" occluded="0" xtl="1257.10" ytl="366.30" xbr="1279.60" ybr="446.40" z_order="0">
+      <attribute name="sign_group">chỉ dẫn</attribute>
+    </box>
+  </track>
+  <track id="2" label="traffic_light" source="manual">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="475.18" ytl="231.57" xbr="543.09" ybr="252.61" z_order="0">
       <attribute name="color">xanh</attribute>
     </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="297.35" ytl="209.98" xbr="365.27" ybr="235.30" z_order="0">
+    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="474.70" ytl="227.74" xbr="541.65" ybr="250.71" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="474.23" ytl="223.90" xbr="540.22" ybr="248.80" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="3" keyframe="0" outside="0" occluded="0" xtl="469.45" ytl="218.16" xbr="535.43" ybr="243.06" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="4" keyframe="1" outside="0" occluded="0" xtl="464.67" ytl="212.42" xbr="530.65" ybr="237.32" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="5" keyframe="0" outside="0" occluded="0" xtl="459.88" ytl="202.38" xbr="525.87" ybr="227.28" z_order="0">
+      <attribute name="color">xanh</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="455.10" ytl="192.34" xbr="521.09" ybr="217.24" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="445.54" ytl="177.03" xbr="520.14" ybr="203.37" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="435.97" ytl="161.73" xbr="519.20" ybr="189.50" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="422.58" ytl="140.69" xbr="505.81" ybr="168.46" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="408.24" ytl="113.90" xbr="501.00" ybr="149.30" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="393.71" ytl="85.49" xbr="486.47" ybr="120.89" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="12" keyframe="0" outside="0" occluded="0" xtl="370.57" ytl="45.21" xbr="476.19" ybr="85.74" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="347.42" ytl="4.92" xbr="465.90" ybr="50.60" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="1" occluded="0" xtl="347.42" ytl="4.92" xbr="465.90" ybr="50.60" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+  </track>
+  <track id="3" label="traffic_light" source="manual">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="321.43" ytl="230.35" xbr="389.36" ybr="255.67" z_order="0">
       <attribute name="color">đỏ</attribute>
     </box>
-    <polyline label="lane" source="manual" occluded="0" points="379.18,718.30;513.70,611.10" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="933.56,720.00;764.90,605.70" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polygon label="road_arrow" source="manual" occluded="1" points="281.30,659.10;326.40,635.70;304.60,631.00;317.30,626.60;279.60,633.50;281.00,640.00;298.00,635.50;306.40,640.50;275.70,656.00" z_order="0">
-      <attribute name="arrow_type">trái</attribute>
-    </polygon>
-    <polyline label="road_curb" source="manual" occluded="0" points="1275.35,675.66;1024.00,609.40" z_order="0">
-    </polyline>
-    <polyline label="road_curb" source="manual" occluded="1" points="4.60,679.30;252.27,613.77" z_order="0">
-    </polyline>
-    <polygon label="drivable" source="manual" occluded="0" points="393.72,718.03;436.57,684.60;866.79,679.48;923.38,716.32" z_order="0">
-    </polygon>
-  </image>
-  <image id="5" name="teamA_c05_006.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="1090.83" ytl="361.39" xbr="1120.04" ybr="430.39" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="459.88" ytl="202.38" xbr="525.87" ybr="227.28" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="284.38" ytl="199.48" xbr="357.24" ybr="225.40" z_order="0">
+    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="316.19" ytl="226.65" xbr="384.11" ybr="251.97" z_order="0">
       <attribute name="color">đỏ</attribute>
     </box>
-    <polyline label="lane" source="manual" occluded="0" points="379.18,718.30;513.35,612.55" z_order="0">
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="310.94" ytl="222.95" xbr="378.86" ybr="248.26" z_order="0">
+      <attribute name="color">đỏ</attribute>
+    </box>
+    <box frame="3" keyframe="0" outside="0" occluded="0" xtl="304.14" ytl="216.46" xbr="372.07" ybr="241.78" z_order="0">
+      <attribute name="color">đỏ</attribute>
+    </box>
+    <box frame="4" keyframe="1" outside="0" occluded="0" xtl="297.35" ytl="209.98" xbr="365.27" ybr="235.30" z_order="0">
+      <attribute name="color">đỏ</attribute>
+    </box>
+    <box frame="5" keyframe="0" outside="0" occluded="0" xtl="284.38" ytl="199.48" xbr="357.24" ybr="225.40" z_order="0">
+      <attribute name="color">đỏ</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="271.42" ytl="188.98" xbr="349.20" ybr="215.50" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="254.13" ytl="173.24" xbr="335.00" ybr="200.70" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="236.84" ytl="157.49" xbr="320.80" ybr="185.90" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="9" keyframe="0" outside="0" occluded="0" xtl="210.39" ytl="133.95" xbr="300.55" ybr="165.65" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="183.93" ytl="110.40" xbr="280.30" ybr="145.40" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="147.98" ytl="77.33" xbr="253.85" ybr="116.05" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="112.02" ytl="44.27" xbr="227.40" ybr="86.70" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="64.19" ytl="0.00" xbr="191.10" ybr="45.60" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="1" occluded="0" xtl="64.19" ytl="0.00" xbr="191.10" ybr="45.60" z_order="0">
+      <attribute name="color">không rõ</attribute>
+    </box>
+  </track>
+  <track id="4" label="lane" source="manual">
+    <polyline frame="0" keyframe="1" outside="0" occluded="0" points="379.18,718.30;491.04,627.78" z_order="0">
       <attribute name="line_type">liền</attribute>
       <attribute name="line_color">trắng</attribute>
     </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="933.56,720.00;769.55,609.65" z_order="0">
+    <polyline frame="1" keyframe="0" outside="0" occluded="0" points="379.18,718.30;497.72,622.99" z_order="0">
       <attribute name="line_type">liền</attribute>
       <attribute name="line_color">trắng</attribute>
     </polyline>
-    <polygon label="road_arrow" source="manual" occluded="0" points="279.60,660.80;320.50,642.20;286.00,637.20;294.20,633.50;264.80,638.70;264.50,645.50;275.90,643.50;295.40,647.00;262.90,661.20" z_order="0">
+    <polyline frame="2" keyframe="1" outside="0" occluded="0" points="379.18,718.30;504.40,618.20" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="3" keyframe="0" outside="0" occluded="0" points="379.18,718.30;509.05,614.65" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="4" keyframe="1" outside="0" occluded="0" points="379.18,718.30;513.70,611.10" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="5" keyframe="0" outside="0" occluded="0" points="379.18,718.30;513.35,612.55" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="6" keyframe="1" outside="0" occluded="0" points="379.18,718.30;513.00,614.00" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="7" keyframe="0" outside="0" occluded="0" points="379.18,718.30;505.55,619.35" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="8" keyframe="1" outside="0" occluded="0" points="379.18,718.30;498.10,624.70" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="9" keyframe="0" outside="0" occluded="0" points="379.18,718.30;488.75,629.50" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="10" keyframe="1" outside="0" occluded="0" points="379.18,718.30;479.40,634.30" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="11" keyframe="0" outside="0" occluded="0" points="379.18,718.30;467.60,643.20" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="12" keyframe="1" outside="0" occluded="0" points="379.18,718.30;455.80,652.10" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="13" keyframe="0" outside="0" occluded="0" points="374.19,717.95;439.00,664.60" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="14" keyframe="1" outside="0" occluded="0" points="369.20,717.60;422.20,677.10" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="15" keyframe="1" outside="0" occluded="0" points="369.20,717.60;394.00,693.70" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="16" keyframe="1" outside="1" occluded="0" points="369.20,717.60;394.00,693.70" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+  </track>
+  <track id="5" label="lane" source="manual">
+    <polyline frame="0" keyframe="1" outside="0" occluded="0" points="933.56,720.00;786.19,622.85" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="1" keyframe="0" outside="0" occluded="0" points="933.56,720.00;777.34,616.77" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="2" keyframe="1" outside="0" occluded="0" points="933.56,720.00;768.50,610.70" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="3" keyframe="0" outside="0" occluded="0" points="933.56,720.00;766.70,608.20" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="4" keyframe="1" outside="0" occluded="0" points="933.56,720.00;764.90,605.70" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="5" keyframe="0" outside="0" occluded="0" points="933.56,720.00;769.55,609.65" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="6" keyframe="1" outside="0" occluded="0" points="933.56,720.00;774.20,613.60" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="7" keyframe="0" outside="0" occluded="0" points="933.56,720.00;777.05,618.25" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="8" keyframe="1" outside="0" occluded="0" points="933.56,720.00;779.90,622.90" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="9" keyframe="0" outside="0" occluded="0" points="924.68,720.00;786.85,626.40" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="10" keyframe="1" outside="0" occluded="0" points="915.80,720.00;793.80,629.90" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="11" keyframe="0" outside="0" occluded="0" points="915.80,720.00;809.15,639.20" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="12" keyframe="1" outside="0" occluded="0" points="915.80,720.00;824.50,648.50" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="13" keyframe="0" outside="0" occluded="0" points="915.80,720.00;840.55,661.35" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="14" keyframe="1" outside="0" occluded="0" points="915.80,720.00;856.60,674.20" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="15" keyframe="1" outside="0" occluded="0" points="915.80,720.00;885.20,692.10" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+    <polyline frame="16" keyframe="1" outside="1" occluded="0" points="915.80,720.00;856.60,674.20" z_order="0">
+      <attribute name="line_type">liền</attribute>
+      <attribute name="line_color">trắng</attribute>
+    </polyline>
+  </track>
+  <track id="6" label="road_arrow" source="manual">
+    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="329.32,637.20;365.29,621.06;336.70,616.91;339.46,614.60;316.86,615.98;315.48,622.90;325.63,620.13;343.15,623.36;320.09,636.28" z_order="0">
       <attribute name="arrow_type">trái</attribute>
     </polygon>
-    <polyline label="road_curb" source="manual" occluded="0" points="1275.35,675.66;1039.00,613.25" z_order="0">
-    </polyline>
-    <polyline label="road_curb" source="manual" occluded="1" points="4.60,679.30;246.93,614.83" z_order="0">
-    </polyline>
-    <polygon label="drivable" source="manual" occluded="0" points="393.72,718.03;441.70,678.60;858.20,675.20;923.38,716.32" z_order="0">
-    </polygon>
-  </image>
-  <image id="6" name="teamA_c05_007.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="1103.96" ytl="357.12" xbr="1136.24" ybr="428.19" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="455.10" ytl="192.34" xbr="521.09" ybr="217.24" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="271.42" ytl="188.98" xbr="349.20" ybr="215.50" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <polyline label="lane" source="manual" occluded="0" points="379.18,718.30;513.00,614.00" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="933.56,720.00;774.20,613.60" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polygon label="road_arrow" source="manual" occluded="1" points="279.60,660.80;320.50,642.20;286.00,637.20;294.20,633.50;264.80,638.70;264.50,645.50;275.90,643.50;295.40,647.00;262.90,661.20" z_order="0">
+    <polygon frame="1" keyframe="0" outside="0" occluded="0" points="319.16,641.70;358.75,624.48;328.95,620.70;330.33,619.55;333.43,617.85;309.28,620.14;308.59,623.60;309.99,626.15;320.11,623.92;336.78,626.63;310.80,640.59" z_order="0">
       <attribute name="arrow_type">trái</attribute>
     </polygon>
-    <polyline label="road_curb" source="manual" occluded="0" points="1275.35,675.66;1054.00,617.10" z_order="0">
-    </polyline>
-    <polyline label="road_curb" source="manual" occluded="1" points="4.60,679.30;241.60,615.90" z_order="0">
-    </polyline>
-    <polygon label="drivable" source="manual" occluded="0" points="393.72,718.03;450.27,672.90;849.07,670.63;923.38,716.32" z_order="0">
-    </polygon>
-  </image>
-  <image id="7" name="teamA_c05_008.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="1124.51" ytl="351.63" xbr="1159.85" ybr="424.74" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="445.54" ytl="177.03" xbr="520.14" ybr="203.37" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="254.13" ytl="173.24" xbr="335.00" ybr="200.70" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <polyline label="lane" source="manual" occluded="0" points="379.18,718.30;505.55,619.35" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="933.56,720.00;777.05,618.25" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polygon label="road_arrow" source="manual" occluded="1" points="205.70,689.10;283.30,657.40;254.40,652.70;257.30,646.30;218.60,654.50;216.60,662.80;231.20,659.30;249.20,663.10;201.00,686.30" z_order="0">
+    <polygon frame="2" keyframe="1" outside="0" occluded="0" points="309.00,646.20;352.20,627.90;321.20,624.50;327.40,621.10;301.70,624.30;304.50,629.40;314.60,627.70;330.40,629.90;301.50,644.90" z_order="0">
       <attribute name="arrow_type">trái</attribute>
     </polygon>
-    <polyline label="road_curb" source="manual" occluded="0" points="1275.35,675.66;1072.00,623.10" z_order="0">
-    </polyline>
-    <polyline label="road_curb" source="manual" occluded="0" points="4.60,679.30;216.60,624.90" z_order="0">
-    </polyline>
-    <polygon label="drivable" source="manual" occluded="0" points="393.72,718.03;458.83,667.20;839.93,666.07;923.38,716.32" z_order="0">
-    </polygon>
-  </image>
-  <image id="8" name="teamA_c05_009.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="1145.05" ytl="346.13" xbr="1183.47" ybr="421.30" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="435.97" ytl="161.73" xbr="519.20" ybr="189.50" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="236.84" ytl="157.49" xbr="320.80" ybr="185.90" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <polyline label="lane" source="manual" occluded="0" points="379.18,718.30;498.10,624.70" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="933.56,720.00;779.90,622.90" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polygon label="road_arrow" source="manual" occluded="0" points="161.90,704.55;254.05,668.00;222.05,662.15;227.25,659.15;228.70,655.95;188.05,663.80;181.15,670.25;191.40,671.90;209.05,672.95;218.05,674.85;153.70,703.15" z_order="0">
+    <polygon frame="3" keyframe="1" outside="0" occluded="1" points="309.00,646.20;352.20,627.90;321.20,624.50;327.40,621.10;301.70,624.30;304.50,629.40;314.60,627.70;330.40,629.90;301.50,644.90" z_order="0">
       <attribute name="arrow_type">trái</attribute>
     </polygon>
-    <polyline label="road_curb" source="manual" occluded="0" points="1275.35,675.66;1090.00,629.10" z_order="0">
-    </polyline>
-    <polyline label="road_curb" source="manual" occluded="0" points="4.60,679.30;193.50,630.00" z_order="0">
-    </polyline>
-    <polygon label="drivable" source="manual" occluded="0" points="393.72,718.03;467.40,661.50;830.80,661.50;923.38,716.32" z_order="0">
-    </polygon>
-  </image>
-  <image id="9" name="teamA_c05_010.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="1172.47" ytl="334.56" xbr="1211.08" ybr="414.75" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="422.58" ytl="140.69" xbr="505.81" ybr="168.46" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="210.39" ytl="133.95" xbr="300.55" ybr="165.65" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <polyline label="lane" source="manual" occluded="0" points="379.18,718.30;488.75,629.50" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="924.68,720.00;786.85,626.40" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polygon label="road_arrow" source="manual" occluded="0" points="118.10,720.00;224.80,678.60;189.70,671.60;200.10,665.60;157.50,673.10;143.70,686.00;166.20,681.00;186.90,686.60;106.40,720.00" z_order="0">
+    <polygon frame="4" keyframe="1" outside="0" occluded="1" points="281.30,659.10;326.40,635.70;304.60,631.00;317.30,626.60;279.60,633.50;281.00,640.00;298.00,635.50;306.40,640.50;275.70,656.00" z_order="0">
       <attribute name="arrow_type">trái</attribute>
     </polygon>
-    <polyline label="road_curb" source="manual" occluded="0" points="1275.35,675.66;1108.00,635.10" z_order="0">
-    </polyline>
-    <polyline label="road_curb" source="manual" occluded="0" points="4.60,679.30;156.35,638.35" z_order="0">
-    </polyline>
-    <polygon label="drivable" source="manual" occluded="0" points="393.72,718.03;466.55,654.65;817.10,653.80;923.38,716.32" z_order="0">
-    </polygon>
-  </image>
-  <image id="10" name="teamA_c05_011.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="1199.90" ytl="323.00" xbr="1238.70" ybr="408.20" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="408.24" ytl="113.90" xbr="501.00" ybr="149.30" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="183.93" ytl="110.40" xbr="280.30" ybr="145.40" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <polyline label="lane" source="manual" occluded="0" points="379.18,718.30;479.40,634.30" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="915.80,720.00;793.80,629.90" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
-    </polyline>
-    <polygon label="road_arrow" source="manual" occluded="0" points="118.10,720.00;185.50,693.60;149.00,685.20;159.40,678.10;105.70,688.10;97.20,700.70;119.00,693.90;142.20,701.60;103.50,718.90" z_order="0">
+    <polygon frame="5" keyframe="1" outside="0" occluded="0" points="279.60,660.80;320.50,642.20;286.00,637.20;294.20,633.50;264.80,638.70;264.50,645.50;275.90,643.50;295.40,647.00;262.90,661.20" z_order="0">
       <attribute name="arrow_type">trái</attribute>
     </polygon>
-    <polyline label="road_curb" source="manual" occluded="0" points="1275.35,675.66;1152.30,641.97" z_order="0">
+    <polygon frame="6" keyframe="1" outside="0" occluded="1" points="279.60,660.80;320.50,642.20;286.00,637.20;294.20,633.50;264.80,638.70;264.50,645.50;275.90,643.50;295.40,647.00;262.90,661.20" z_order="0">
+      <attribute name="arrow_type">trái</attribute>
+    </polygon>
+    <polygon frame="7" keyframe="1" outside="0" occluded="1" points="205.70,689.10;283.30,657.40;254.40,652.70;257.30,646.30;218.60,654.50;216.60,662.80;231.20,659.30;249.20,663.10;201.00,686.30" z_order="0">
+      <attribute name="arrow_type">trái</attribute>
+    </polygon>
+    <polygon frame="8" keyframe="1" outside="0" occluded="0" points="161.90,704.55;254.05,668.00;222.05,662.15;227.25,659.15;228.70,655.95;188.05,663.80;181.15,670.25;191.40,671.90;209.05,672.95;218.05,674.85;153.70,703.15" z_order="0">
+      <attribute name="arrow_type">trái</attribute>
+    </polygon>
+    <polygon frame="9" keyframe="1" outside="0" occluded="0" points="118.10,720.00;224.80,678.60;189.70,671.60;200.10,665.60;157.50,673.10;143.70,686.00;166.20,681.00;186.90,686.60;106.40,720.00" z_order="0">
+      <attribute name="arrow_type">trái</attribute>
+    </polygon>
+    <polygon frame="10" keyframe="1" outside="0" occluded="0" points="118.10,720.00;185.50,693.60;149.00,685.20;159.40,678.10;105.70,688.10;97.20,700.70;119.00,693.90;142.20,701.60;103.50,718.90" z_order="0">
+      <attribute name="arrow_type">trái</attribute>
+    </polygon>
+    <polygon frame="11" keyframe="1" outside="1" occluded="0" points="118.10,720.00;185.50,693.60;149.00,685.20;159.40,678.10;105.70,688.10;97.20,700.70;119.00,693.90;142.20,701.60;72.80,719.30" z_order="0">
+      <attribute name="arrow_type">trái</attribute>
+    </polygon>
+  </track>
+  <track id="7" label="road_curb" source="manual">
+    <polyline frame="0" keyframe="1" outside="0" occluded="0" points="1275.35,675.66;987.12,599.95" z_order="0">
     </polyline>
-    <polyline label="road_curb" source="manual" occluded="0" points="4.60,679.30;119.20,646.70" z_order="0">
+    <polyline frame="1" keyframe="0" outside="0" occluded="0" points="1275.35,675.66;995.71,601.22" z_order="0">
     </polyline>
-    <polygon label="drivable" source="manual" occluded="0" points="393.72,718.03;465.70,647.80;803.40,646.10;923.38,716.32" z_order="0">
-    </polygon>
-  </image>
-  <image id="11" name="teamA_c05_012.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="1233.10" ytl="310.20" xbr="1279.60" ybr="399.10" z_order="0">
-      <attribute name="color">xanh</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="393.71" ytl="85.49" xbr="486.47" ybr="120.89" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="147.98" ytl="77.33" xbr="253.85" ybr="116.05" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <polyline label="lane" source="manual" occluded="0" points="379.18,718.30;467.60,643.20" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
+    <polyline frame="2" keyframe="1" outside="0" occluded="0" points="1275.35,675.66;1004.30,602.50" z_order="0">
     </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="915.80,720.00;809.15,639.20" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
+    <polyline frame="3" keyframe="0" outside="0" occluded="0" points="1275.35,675.66;1014.15,605.95" z_order="0">
     </polyline>
-    <polyline label="road_curb" source="manual" occluded="0" points="1275.35,675.66;1196.60,648.83" z_order="0">
+    <polyline frame="4" keyframe="1" outside="0" occluded="0" points="1275.35,675.66;1024.00,609.40" z_order="0">
     </polyline>
-    <polyline label="road_curb" source="manual" occluded="0" points="4.60,679.30;80.10,655.00" z_order="0">
+    <polyline frame="5" keyframe="0" outside="0" occluded="0" points="1275.35,675.66;1039.00,613.25" z_order="0">
     </polyline>
-    <polygon label="crosswalk" source="manual" occluded="0" points="705.73,617.85;1103.95,622.46;1075.77,603.25;701.06,605.17" z_order="0">
-    </polygon>
-    <polygon label="drivable" source="manual" occluded="0" points="393.72,718.03;473.85,644.10;796.75,640.15;923.38,716.32" z_order="0">
-    </polygon>
-  </image>
-  <image id="12" name="teamA_c05_013.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="370.57" ytl="45.21" xbr="476.19" ybr="85.74" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="112.02" ytl="44.27" xbr="227.40" ybr="86.70" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <polyline label="lane" source="manual" occluded="0" points="379.18,718.30;455.80,652.10" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
+    <polyline frame="6" keyframe="1" outside="0" occluded="0" points="1275.35,675.66;1054.00,617.10" z_order="0">
     </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="915.80,720.00;824.50,648.50" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
+    <polyline frame="7" keyframe="0" outside="0" occluded="0" points="1275.35,675.66;1072.00,623.10" z_order="0">
     </polyline>
-    <polyline label="road_curb" source="manual" occluded="0" points="1275.35,675.66;1240.90,655.70" z_order="0">
+    <polyline frame="8" keyframe="0" outside="0" occluded="0" points="1275.35,675.66;1090.00,629.10" z_order="0">
     </polyline>
-    <polygon label="crosswalk" source="manual" occluded="0" points="699.67,626.72;1120.83,631.33;1106.73,621.72;1057.78,609.07;697.48,609.88" z_order="0">
-    </polygon>
-    <polygon label="drivable" source="manual" occluded="0" points="393.72,718.03;482.00,640.40;790.10,634.20;923.38,716.32" z_order="0">
-    </polygon>
-  </image>
-  <image id="13" name="teamA_c05_014.jpg" width="1280" height="720">
-    <box label="traffic_light" source="manual" occluded="0" xtl="347.42" ytl="4.92" xbr="465.90" ybr="50.60" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <box label="traffic_light" source="manual" occluded="0" xtl="64.19" ytl="0.00" xbr="191.10" ybr="45.60" z_order="0">
-      <attribute name="color">không rõ</attribute>
-    </box>
-    <polyline label="lane" source="manual" occluded="0" points="374.19,717.95;439.00,664.60" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
+    <polyline frame="9" keyframe="1" outside="0" occluded="0" points="1275.35,675.66;1108.00,635.10" z_order="0">
     </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="915.80,720.00;840.55,661.35" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
+    <polyline frame="10" keyframe="0" outside="0" occluded="0" points="1275.35,675.66;1152.30,641.97" z_order="0">
     </polyline>
-    <polygon label="crosswalk" source="manual" occluded="0" points="693.60,635.60;1137.70,640.20;1039.80,614.90;693.90,614.60" z_order="0">
-    </polygon>
-    <polygon label="drivable" source="manual" occluded="0" points="393.72,718.03;487.20,630.05;778.25,629.00;923.38,716.32" z_order="0">
-    </polygon>
-  </image>
-  <image id="14" name="teamA_c05_015.jpg" width="1280" height="720">
-    <polyline label="lane" source="manual" occluded="0" points="369.20,717.60;422.20,677.10" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
+    <polyline frame="11" keyframe="0" outside="0" occluded="0" points="1275.35,675.66;1196.60,648.83" z_order="0">
     </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="915.80,720.00;856.60,674.20" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
+    <polyline frame="12" keyframe="1" outside="0" occluded="0" points="1275.35,675.66;1240.90,655.70" z_order="0">
     </polyline>
-    <polygon label="crosswalk" source="manual" occluded="1" points="103.50,654.40;1176.45,648.80;1075.50,621.55;111.70,635.90" z_order="0">
-    </polygon>
-    <polygon label="drivable" source="manual" occluded="1" points="393.72,718.03;492.40,619.70;766.40,623.80;923.38,716.32" z_order="0">
-    </polygon>
-  </image>
-  <image id="15" name="teamA_c05_016.jpg" width="1280" height="720">
-    <polyline label="lane" source="manual" occluded="0" points="369.20,717.60;394.00,693.70" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
+    <polyline frame="13" keyframe="1" outside="1" occluded="0" points="1275.35,675.66;1240.90,655.70" z_order="0">
     </polyline>
-    <polyline label="lane" source="manual" occluded="0" points="915.80,720.00;885.20,692.10" z_order="0">
-      <attribute name="line_type">liền</attribute>
-      <attribute name="line_color">trắng</attribute>
+  </track>
+  <track id="8" label="road_curb" source="manual">
+    <polyline frame="0" keyframe="1" outside="0" occluded="0" points="47.52,667.17;288.36,602.48" z_order="0">
     </polyline>
-    <polygon label="crosswalk" source="manual" occluded="1" points="43.70,661.40;1215.20,657.40;1111.20,628.20;51.00,639.40" z_order="0">
+    <polyline frame="1" keyframe="1" outside="0" occluded="1" points="26.06,673.24;288.36,602.48" z_order="0">
+    </polyline>
+    <polyline frame="2" keyframe="1" outside="0" occluded="1" points="4.60,679.30;273.60,603.10" z_order="0">
+    </polyline>
+    <polyline frame="3" keyframe="1" outside="0" occluded="1" points="4.60,679.30;257.60,612.70" z_order="0">
+    </polyline>
+    <polyline frame="4" keyframe="0" outside="0" occluded="1" points="4.60,679.30;252.27,613.77" z_order="0">
+    </polyline>
+    <polyline frame="5" keyframe="0" outside="0" occluded="1" points="4.60,679.30;246.93,614.83" z_order="0">
+    </polyline>
+    <polyline frame="6" keyframe="1" outside="0" occluded="1" points="4.60,679.30;241.60,615.90" z_order="0">
+    </polyline>
+    <polyline frame="7" keyframe="1" outside="0" occluded="0" points="4.60,679.30;216.60,624.90" z_order="0">
+    </polyline>
+    <polyline frame="8" keyframe="1" outside="0" occluded="0" points="4.60,679.30;193.50,630.00" z_order="0">
+    </polyline>
+    <polyline frame="9" keyframe="0" outside="0" occluded="0" points="4.60,679.30;156.35,638.35" z_order="0">
+    </polyline>
+    <polyline frame="10" keyframe="1" outside="0" occluded="0" points="4.60,679.30;119.20,646.70" z_order="0">
+    </polyline>
+    <polyline frame="11" keyframe="1" outside="0" occluded="0" points="4.60,679.30;80.10,655.00" z_order="0">
+    </polyline>
+    <polyline frame="12" keyframe="1" outside="1" occluded="0" points="4.60,679.30;80.10,655.00" z_order="0">
+    </polyline>
+  </track>
+  <track id="9" label="crosswalk" source="manual">
+    <polygon frame="11" keyframe="1" outside="0" occluded="0" points="705.73,617.85;1103.95,622.46;1075.77,603.25;701.06,605.17" z_order="0">
     </polygon>
-    <polygon label="drivable" source="manual" occluded="1" points="393.72,718.03;492.90,617.73;762.43,620.33;923.38,716.32" z_order="0">
+    <polygon frame="12" keyframe="0" outside="0" occluded="0" points="699.67,626.72;1120.83,631.33;1106.73,621.72;1057.78,609.07;697.48,609.88" z_order="0">
     </polygon>
-  </image>
-  <image id="16" name="teamA_c05_017.jpg" width="1280" height="720">
-    <polygon label="crosswalk" source="manual" occluded="1" points="22.85,679.75;1247.60,663.75;1156.95,639.30;26.20,658.25" z_order="0">
+    <polygon frame="13" keyframe="1" outside="0" occluded="0" points="693.60,635.60;1137.70,640.20;1039.80,614.90;693.90,614.60" z_order="0">
     </polygon>
-    <polygon label="drivable" source="manual" occluded="1" points="393.72,718.03;493.40,615.77;758.47,616.87;923.38,716.32" z_order="0">
+    <polygon frame="14" keyframe="1" outside="0" occluded="1" points="103.50,654.40;1176.45,648.80;1075.50,621.55;111.70,635.90" z_order="0">
     </polygon>
-  </image>
-  <image id="17" name="teamA_c05_018.jpg" width="1280" height="720">
-    <polygon label="crosswalk" source="manual" occluded="0" points="2.00,698.10;1280.00,670.10;1202.70,650.40;1.40,677.10" z_order="0">
+    <polygon frame="15" keyframe="1" outside="0" occluded="1" points="43.70,661.40;1215.20,657.40;1111.20,628.20;51.00,639.40" z_order="0">
     </polygon>
-    <polygon label="drivable" source="manual" occluded="1" points="393.72,718.03;493.90,613.80;754.50,613.40;923.38,716.32" z_order="0">
+    <polygon frame="16" keyframe="0" outside="0" occluded="1" points="22.85,679.75;1247.60,663.75;1156.95,639.30;26.20,658.25" z_order="0">
     </polygon>
-  </image>
-  <image id="18" name="teamA_c05_019.jpg" width="1280" height="720">
-    <polygon label="crosswalk" source="manual" occluded="1" points="6.90,720.00;1280.00,706.90;1279.60,669.80;0.70,683.05" z_order="0">
+    <polygon frame="17" keyframe="1" outside="0" occluded="0" points="2.00,698.10;1280.00,670.10;1202.70,650.40;1.40,677.10" z_order="0">
     </polygon>
-    <polygon label="drivable" source="manual" occluded="1" points="4.10,720.00;317.60,613.80;979.70,609.00;1233.00,714.80" z_order="0">
+    <polygon frame="18" keyframe="1" outside="0" occluded="1" points="6.90,720.00;1280.00,706.90;1279.60,669.80;0.70,683.05" z_order="0">
     </polygon>
-  </image>
-  <image id="19" name="teamA_c05_020.jpg" width="1280" height="720">
-    <polygon label="crosswalk" source="manual" occluded="0" points="0.00,718.80;1280.00,720.00;1255.80,686.30;0.00,689.00" z_order="0">
+    <polygon frame="19" keyframe="1" outside="0" occluded="0" points="0.00,718.80;1280.00,720.00;1255.80,686.30;0.00,689.00" z_order="0">
     </polygon>
-    <polygon label="drivable" source="manual" occluded="1" points="4.10,720.00;317.60,613.80;1126.20,593.60;1280.00,720.00" z_order="0">
+  </track>
+  <track id="10" label="drivable" source="manual">
+    <polygon frame="3" keyframe="1" outside="0" occluded="0" points="393.72,718.03;431.43,690.61;875.39,683.75;923.38,716.32" z_order="0">
     </polygon>
-  </image>
+    <polygon frame="4" keyframe="0" outside="0" occluded="0" points="393.72,718.03;436.57,684.60;866.79,679.48;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="5" keyframe="1" outside="0" occluded="0" points="393.72,718.03;441.70,678.60;858.20,675.20;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="6" keyframe="0" outside="0" occluded="0" points="393.72,718.03;450.27,672.90;849.07,670.63;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="7" keyframe="0" outside="0" occluded="0" points="393.72,718.03;458.83,667.20;839.93,666.07;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="8" keyframe="1" outside="0" occluded="0" points="393.72,718.03;467.40,661.50;830.80,661.50;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="9" keyframe="0" outside="0" occluded="0" points="393.72,718.03;466.55,654.65;817.10,653.80;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="10" keyframe="1" outside="0" occluded="0" points="393.72,718.03;465.70,647.80;803.40,646.10;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="11" keyframe="0" outside="0" occluded="0" points="393.72,718.03;473.85,644.10;796.75,640.15;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="12" keyframe="1" outside="0" occluded="0" points="393.72,718.03;482.00,640.40;790.10,634.20;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="13" keyframe="0" outside="0" occluded="0" points="393.72,718.03;487.20,630.05;778.25,629.00;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="14" keyframe="1" outside="0" occluded="1" points="393.72,718.03;492.40,619.70;766.40,623.80;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="15" keyframe="0" outside="0" occluded="1" points="393.72,718.03;492.90,617.73;762.43,620.33;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="16" keyframe="0" outside="0" occluded="1" points="393.72,718.03;493.40,615.77;758.47,616.87;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="17" keyframe="1" outside="0" occluded="1" points="393.72,718.03;493.90,613.80;754.50,613.40;923.38,716.32" z_order="0">
+    </polygon>
+    <polygon frame="18" keyframe="1" outside="0" occluded="1" points="4.10,720.00;317.60,613.80;979.70,609.00;1233.00,714.80" z_order="0">
+    </polygon>
+    <polygon frame="19" keyframe="1" outside="0" occluded="1" points="4.10,720.00;317.60,613.80;1126.20,593.60;1280.00,720.00" z_order="0">
+    </polygon>
+  </track>
 </annotations>
